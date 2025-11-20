@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+tabula-py
+openpyxl
+redis
+celery
+slowapi
+itsdangerous
+python-dotenv
+pyclamd
+clamd
+loguru

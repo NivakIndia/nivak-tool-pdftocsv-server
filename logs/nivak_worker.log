@@ -1,0 +1,241 @@
+2025-11-17 21:55:39 | DEBUG | clamd scan result: {} | main.py:91
+2025-11-17 21:55:40 | INFO | Enqueued job 0e9f2b26-31b5-4b90-8913-a72242859f39 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_0586bd764d284336af18276338f67e14.pdf | main.py:181
+2025-11-17 22:04:30 | DEBUG | clamd scan result: {} | main.py:91
+2025-11-17 22:04:30 | INFO | Enqueued job ef96dc80-e3ed-41c5-8548-71453f221aba for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_1912fa8fe8064b558389eb0b9a5b314f.pdf | main.py:181
+2025-11-19 21:07:10 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:07:10 | INFO | Enqueued job d5e66ec2-80fe-4380-ba51-a19f0cbe5309 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_e5c73bfa6d35487ebc74fcac40e8c3a1.pdf | main.py:157
+2025-11-19 21:07:33 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:07:33 | INFO | Enqueued job 3d29e819-b2e9-4446-a98e-224eda6bff1a for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_73a49e3e38ae43698433f4e3938b606f.pdf | main.py:157
+2025-11-19 21:11:06 | ERROR | Status check error | main.py:196
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 336
+               │     └ 3
+               └ <function _main at 0x000001B568E5B920>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 336
+           │    └ <function BaseProcess._bootstrap at 0x000001B568B38360>
+           └ <SpawnProcess name='SpawnProcess-3' parent=8764 started>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x000001B568B33880>
+    └ <SpawnProcess name='SpawnProcess-3' parent=8764 started>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x000001B568E27CD0>, 'target': <bound method Server.run of <uvicorn.server.Server...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-3' parent=8764 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-3' parent=8764 started>
+    │    └ <function subprocess_started at 0x000001B56B2B07C0>
+    └ <SpawnProcess name='SpawnProcess-3' parent=8764 started>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=756, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x000001B56B2D2450>>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x000001B56B244CC0>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x000001B568E27CD0>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x000001B56B2D2450>
+           │           │    │             └ [<socket.socket fd=756, family=2, type=1, proto=6, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x000001B56B28F4C0>
+           │           └ <uvicorn.server.Server object at 0x000001B56B2D2450>
+           └ <function asyncio_run at 0x000001B56B09A200>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\uvicorn\_compat.py", line 30, in asyncio_run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x000001B56B2B8A90>
+           │      └ <function Runner.run at 0x000001B56AB5FF60>
+           └ <asyncio.runners.Runner object at 0x000001B568E12C10>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\uvicorn\server...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x000001B56AB5DA80>
+           │    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x000001B568E12C10>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 641, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x000001B56AB5D9E0>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 608, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001B56AB5F7E0>
+    └ <_WindowsSelectorEventLoop running=True closed=False debug=False>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1936, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001B56AAA4E00>
+    └ <Handle <TaskStepMethWrapper object at 0x000001B5051ADBD0>()>
+  File "C:\Users\kavin\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x000001B5051ADBD0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x000001B5051ADBD0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x000001B5051ADBD0>()>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+          │    │   │      │                      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x000001B5051B4CC0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.cors.CORSMiddleware object at 0x000001B5043D3A90>
+          └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x000001B504BF5F90>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+          │    │               │      │        │                     └ Headers({'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 ...
+          │    │               │      │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x000001B5051B4CC0>
+          │    │               │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │    │               └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function CORSMiddleware.simple_response at 0x000001B56C465260>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x000001B5043D3A90>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+          │    │   │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x000001B5043D3A90...
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001B56DB81310>
+          └ <starlette.middleware.cors.CORSMiddleware object at 0x000001B5043D3A90>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ functools.partial(<bound method CORSMiddleware.send of <starlette.middleware.cors.CORSMiddleware object at 0x000001B5043D3A90...
+          │                            │    │    │     │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x000001B5051C8890>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001B56B2DB310>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x000001B56DB81310>
+          └ <function wrap_app_handling_exceptions at 0x000001B56C3AAFC0>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505212E80>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001B56B2DB310>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505212E80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x000001B56DADB5D0>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x000001B56B2DB310>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505212E80>
+          │    │                │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x000001B56DADB5D0>>
+          └ <fastapi.routing.APIRouter object at 0x000001B56DADB5D0>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505212E80>
+          │     │      │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function Route.handle at 0x000001B56C3C4720>
+          └ APIRoute(path='/status/{job_id}', name='status', methods=['GET'])
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505212E80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function request_response.<locals>.app at 0x000001B5051B42C0>
+          └ APIRoute(path='/status/{job_id}', name='status', methods=['GET'])
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\fastapi\routing.py", line 125, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505212E80>
+          │                            │    │        │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x000001B5051C88D0>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x000001B505212F20>
+          └ <function wrap_app_handling_exceptions at 0x000001B56C3AAFC0>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x000001B505213060>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x000001B5051B5A80>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x000001B505212F20>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\fastapi\routing.py", line 111, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x000001B5051C88D0>
+                     └ <function get_request_handler.<locals>.app at 0x000001B5051B4040>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\fastapi\routing.py", line 391, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x000001B56C3C65C0>
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\fastapi\routing.py", line 290, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'api_key': 'demo-key-12345', 'job_id': '3d29e819-b2e9-4446-a98e-224eda6bff1a', 'request': <starlette.requests.Request object...
+                 │         └ <function status at 0x000001B5051B4220>
+                 └ Dependant(path_params=[ModelField(field_info=Path(PydanticUndefined), name='job_id', mode='validation')], query_params=[], he...
+  File "K:\Nivak\nivak-pdf-converter\env\Lib\site-packages\slowapi\extension.py", line 734, in async_wrapper
+    response = await func(*args, **kwargs)  # type: ignore
+                     │     │       └ {'api_key': 'demo-key-12345', 'job_id': '3d29e819-b2e9-4446-a98e-224eda6bff1a', 'request': <starlette.requests.Request object...
+                     │     └ ()
+                     └ <function status at 0x000001B5051B40E0>
+
+> File "K:\Nivak\nivak-pdf-converter\main.py", line 182, in status
+    print(f"Status check for job {job_id}: {res.state}")
+
+NameError: name 'printf' is not defined
+2025-11-19 21:17:08 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_0586bd764d284336af18276338f67e14.pdf | tasks.py:33
+2025-11-19 21:17:10 | INFO | Task finished 0e9f2b26-31b5-4b90-8913-a72242859f39, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_0586bd764d284336af18276338f67e14.xlsx | tasks.py:72
+2025-11-19 21:17:10 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_1912fa8fe8064b558389eb0b9a5b314f.pdf | tasks.py:33
+2025-11-19 21:17:11 | INFO | Task finished ef96dc80-e3ed-41c5-8548-71453f221aba, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_1912fa8fe8064b558389eb0b9a5b314f.xlsx | tasks.py:72
+2025-11-19 21:17:11 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_e5c73bfa6d35487ebc74fcac40e8c3a1.pdf | tasks.py:33
+2025-11-19 21:17:12 | INFO | Task finished d5e66ec2-80fe-4380-ba51-a19f0cbe5309, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_e5c73bfa6d35487ebc74fcac40e8c3a1.xlsx | tasks.py:72
+2025-11-19 21:17:12 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_73a49e3e38ae43698433f4e3938b606f.pdf | tasks.py:33
+2025-11-19 21:17:14 | INFO | Task finished 3d29e819-b2e9-4446-a98e-224eda6bff1a, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_73a49e3e38ae43698433f4e3938b606f.xlsx | tasks.py:72
+2025-11-19 21:21:17 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:21:17 | INFO | Enqueued job 398a4df4-9479-4906-a45d-6161701f5f0f for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_3213f987ca0e4b87ae5597559b708026.pdf | main.py:157
+2025-11-19 21:23:17 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_3213f987ca0e4b87ae5597559b708026.pdf | tasks.py:33
+2025-11-19 21:23:19 | INFO | Task finished 398a4df4-9479-4906-a45d-6161701f5f0f, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_3213f987ca0e4b87ae5597559b708026.xlsx | tasks.py:72
+2025-11-19 21:29:52 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:29:52 | INFO | Enqueued job 6c51cf44-0180-4e2d-b337-2d151fcb5b76 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_ccf961f111d74080a98dcdcd68ff9073.pdf | main.py:157
+2025-11-19 21:31:13 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_ccf961f111d74080a98dcdcd68ff9073.pdf | tasks.py:33
+2025-11-19 21:31:15 | INFO | Task finished 6c51cf44-0180-4e2d-b337-2d151fcb5b76, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_ccf961f111d74080a98dcdcd68ff9073.xlsx | tasks.py:72
+2025-11-19 21:34:27 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:34:28 | INFO | Enqueued job 04cbb54f-f641-4be4-a0f2-6b5f908a1b8f for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_ec8341d2795b4e4ebb80736c7f80ed69.pdf | main.py:157
+2025-11-19 21:38:30 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_ec8341d2795b4e4ebb80736c7f80ed69.pdf | tasks.py:33
+2025-11-19 21:38:32 | INFO | Task finished 04cbb54f-f641-4be4-a0f2-6b5f908a1b8f, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_ec8341d2795b4e4ebb80736c7f80ed69.xlsx | tasks.py:72
+2025-11-19 21:39:29 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:39:29 | INFO | Enqueued job fc06c386-bc40-4fc6-9754-69c9991e559c for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_758f3c00f30d4ae6a7fa5039b106c3fb.pdf | main.py:157
+2025-11-19 21:39:29 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_758f3c00f30d4ae6a7fa5039b106c3fb.pdf | tasks.py:33
+2025-11-19 21:39:30 | INFO | Task finished fc06c386-bc40-4fc6-9754-69c9991e559c, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_758f3c00f30d4ae6a7fa5039b106c3fb.xlsx | tasks.py:72
+2025-11-19 21:53:37 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-19 21:53:37 | INFO | Enqueued job 341857f0-4d15-48f0-8737-24bd45e9217e for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_f6f72779f70a43a389439816dae80492.pdf | main.py:157
+2025-11-19 21:53:37 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_f6f72779f70a43a389439816dae80492.pdf | tasks.py:33
+2025-11-19 21:53:41 | INFO | Task finished 341857f0-4d15-48f0-8737-24bd45e9217e, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_f6f72779f70a43a389439816dae80492.xlsx | tasks.py:72
+2025-11-19 21:53:44 | INFO | Serving download for job 341857f0-4d15-48f0-8737-24bd45e9217e file C:\Users\kavin\AppData\Local\Temp\nivak_upload_f6f72779f70a43a389439816dae80492.xlsx | main.py:223
+2025-11-20 21:16:14 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:16:14 | INFO | Enqueued job c229faa7-dce6-4896-9a4d-5a32b46ff6ae for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_82d563d4333345d1ae4be8b93aa354f0.pdf | main.py:157
+2025-11-20 21:16:14 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_82d563d4333345d1ae4be8b93aa354f0.pdf | tasks.py:33
+2025-11-20 21:16:16 | INFO | Task finished c229faa7-dce6-4896-9a4d-5a32b46ff6ae, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_82d563d4333345d1ae4be8b93aa354f0.xlsx | tasks.py:72
+2025-11-20 21:16:21 | INFO | Serving download for job c229faa7-dce6-4896-9a4d-5a32b46ff6ae file C:\Users\kavin\AppData\Local\Temp\nivak_upload_82d563d4333345d1ae4be8b93aa354f0.xlsx | main.py:224
+2025-11-20 21:20:46 | INFO | Serving download for job c229faa7-dce6-4896-9a4d-5a32b46ff6ae file C:\Users\kavin\AppData\Local\Temp\nivak_upload_82d563d4333345d1ae4be8b93aa354f0.xlsx | main.py:224
+2025-11-20 21:21:54 | INFO | Serving download for job c229faa7-dce6-4896-9a4d-5a32b46ff6ae file C:\Users\kavin\AppData\Local\Temp\nivak_upload_82d563d4333345d1ae4be8b93aa354f0.xlsx | main.py:224
+2025-11-20 21:26:54 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:26:55 | INFO | Enqueued job 38bd5c83-297c-42d0-8b7d-92c681a79ee1 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_1494d1dcf6054d33a0f025d2d6e7b318.pdf | main.py:157
+2025-11-20 21:26:55 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:26:55 | INFO | Enqueued job 77ce54c8-e807-4cfd-80f9-8a5910a30670 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_8fef6b7f24c6476a8247ce1287888e60.pdf | main.py:157
+2025-11-20 21:26:55 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_1494d1dcf6054d33a0f025d2d6e7b318.pdf | tasks.py:33
+2025-11-20 21:26:58 | INFO | Task finished 38bd5c83-297c-42d0-8b7d-92c681a79ee1, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_1494d1dcf6054d33a0f025d2d6e7b318.xlsx | tasks.py:72
+2025-11-20 21:26:58 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_8fef6b7f24c6476a8247ce1287888e60.pdf | tasks.py:33
+2025-11-20 21:26:59 | INFO | Task finished 77ce54c8-e807-4cfd-80f9-8a5910a30670, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_8fef6b7f24c6476a8247ce1287888e60.xlsx | tasks.py:72
+2025-11-20 21:27:32 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:27:32 | INFO | Enqueued job 429c7f8f-4214-4ddd-a07f-91d38b0af9b9 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_9adfca2500ce47648e91d20755d43bf3.pdf | main.py:157
+2025-11-20 21:27:32 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_9adfca2500ce47648e91d20755d43bf3.pdf | tasks.py:33
+2025-11-20 21:27:32 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:27:32 | INFO | Enqueued job 3510d56f-df1e-4610-a245-f2161b82c649 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_185e36c166404db999903ea56f809046.pdf | main.py:157
+2025-11-20 21:27:34 | INFO | Task finished 429c7f8f-4214-4ddd-a07f-91d38b0af9b9, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_9adfca2500ce47648e91d20755d43bf3.xlsx | tasks.py:72
+2025-11-20 21:27:34 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_185e36c166404db999903ea56f809046.pdf | tasks.py:33
+2025-11-20 21:27:35 | INFO | Task finished 3510d56f-df1e-4610-a245-f2161b82c649, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_185e36c166404db999903ea56f809046.xlsx | tasks.py:72
+2025-11-20 21:41:07 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:41:07 | INFO | Enqueued job efe8e0a8-602c-47bb-ab03-0b6bfd4895e8 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_0b57c9463a7e40f48e1cf7f552416fdd.pdf | main.py:157
+2025-11-20 21:41:07 | DEBUG | clamd scan result: {} | main.py:79
+2025-11-20 21:41:07 | INFO | Enqueued job ff7bd001-2752-4be5-a38f-2e2c94276a68 for file C:\Users\kavin\AppData\Local\Temp\nivak_upload_fc1ba8a1ff754565b9dc0623d7f59ebf.pdf | main.py:157
+2025-11-20 21:41:07 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_0b57c9463a7e40f48e1cf7f552416fdd.pdf | tasks.py:33
+2025-11-20 21:41:09 | INFO | Task finished efe8e0a8-602c-47bb-ab03-0b6bfd4895e8, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_0b57c9463a7e40f48e1cf7f552416fdd.xlsx | tasks.py:72
+2025-11-20 21:41:09 | INFO | Task started convert C:\Users\kavin\AppData\Local\Temp\nivak_upload_fc1ba8a1ff754565b9dc0623d7f59ebf.pdf | tasks.py:33
+2025-11-20 21:41:12 | INFO | Task finished ff7bd001-2752-4be5-a38f-2e2c94276a68, output C:\Users\kavin\AppData\Local\Temp\nivak_upload_fc1ba8a1ff754565b9dc0623d7f59ebf.xlsx | tasks.py:72
+2025-11-20 21:41:17 | INFO | Serving download for job ff7bd001-2752-4be5-a38f-2e2c94276a68 file C:\Users\kavin\AppData\Local\Temp\nivak_upload_fc1ba8a1ff754565b9dc0623d7f59ebf.xlsx | main.py:224
+2025-11-20 21:41:20 | INFO | Serving download for job efe8e0a8-602c-47bb-ab03-0b6bfd4895e8 file C:\Users\kavin\AppData\Local\Temp\nivak_upload_0b57c9463a7e40f48e1cf7f552416fdd.xlsx | main.py:224

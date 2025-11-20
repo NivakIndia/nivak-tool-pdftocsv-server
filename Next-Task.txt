@@ -1,0 +1,15 @@
+Use HTTPS (TLS) for all external traffic.
+
+Store API keys in DB and associate rate limits/quota per key.
+
+Use signed URLs with expiry for downloads (we used itsdangerous).
+
+Use Cloud Storage (S3) for outputs with pre-signed URLs and lifecycle rules (better than local temp files).
+
+Use VirusTotal or additional AV engines for high-security environments.
+
+Enforce stronger authentication and per-tenant quotas if multi-tenant.
+
+Run Celery with prefetch_multiplier=1 and monitor worker memory.
+
+Add Prometheus metrics + Grafana for monitoring.

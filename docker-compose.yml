@@ -1,0 +1,18 @@
+version: "3.8"
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: nivak_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+
+  clamav:
+    image: mkodockx/docker-clamav:alpine
+    container_name: nivak_clamav
+    ports:
+      - "3310:3310"
+
+volumes:
+  redis-data:
